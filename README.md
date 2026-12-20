@@ -1,40 +1,43 @@
 # Dev Shakya
 
-**Full-Stack Developer · TypeScript · PHP · Laravel · Next.js**
+**Full-Stack Web Developer — Laravel · Next.js · TypeScript · Shopify · WordPress**
 
-I build web applications and developer tools, with a focus on backend architecture, server-rendered experiences, and the infrastructure that runs them.
+I help businesses ship faster, sell more, and automate the boring parts. 2 years of freelance work building and deploying Shopify, WordPress/WooCommerce and Next.js sites for clients in India and abroad — plus my own SaaS, [Resend](https://resend.in), a WhatsApp Business API / CRM / automation platform.
 
-Currently building **ForgeTS**, a TypeScript web framework for Node JS.
+**Available for freelance projects worldwide.** 📩 sdev66878@gmail.com
+
+## What I can do for you
+
+- **Ecommerce** — Shopify & WooCommerce stores, theme customisation, checkout setup, payment gateways
+- **Speed & frontend optimisation** — Core Web Vitals, bundle-size reduction, image/asset optimisation, caching
+- **SEO** — technical SEO, Search Console & Analytics setup, sitemaps, indexing fixes, schema
+- **Web apps** — Laravel & Next.js builds, REST APIs, bug fixes, production hardening
+- **Automation** — n8n workflows, Telegram/WhatsApp bots, order tracking & digital delivery automation
+- **DevOps** — AWS EC2, Nginx, PHP-FPM, SSL, GitHub Actions
 
 ## Selected projects
 
-### [ForgeTS](https://github.com/sdev4522/ForgeTS)
-A TypeScript-first web framework for Node JS with routing, an Active Record ORM, dependency injection, React SSR, security middleware, and a CLI.
+### [Resend](https://resend.in) — WhatsApp Business API SaaS
+Shared team inbox, no-code chatbots and broadcasts for Indian D2C & SMBs, with 0% platform markup. Get WhatsApp API in 5 minutes.
 
-**Stack:** TypeScript, Node JS, React, Kysely
+### [ForgeTS](https://github.com/sdev4522/ForgeTS)
+Batteries-included TypeScript web framework for Node.js — Laravel-style MVC, Active Record ORM (MySQL, MongoDB), React 19 SSR, DI, migrations and a CLI.
 
 ### [LocalForge](https://github.com/sdev4522/LocalForge)
-A native Linux development-stack manager for Nginx, PHP-FPM, MariaDB, local domains, HTTPS, and logs — without Docker.
-
-**Stack:** Node.js, Linux, Nginx, PHP-FPM, MariaDB
+Docker-free local dev stack manager for Linux (Fedora, Ubuntu, Arch) — Nginx, MariaDB/MySQL, PHP-FPM, local HTTPS and .local domains from a dashboard + CLI.
 
 ### [LUNE E-Commerce](https://github.com/sdev4522/Ecommerce)
-A decoupled commerce project with a Next.js storefront and a Laravel/Botble backend.
+Decoupled commerce build — Next.js storefront with a Laravel/Botble backend.
 
-**Stack:** Next.js, React, TypeScript, Laravel, PHP, MySQL
+## Stack
 
-## Tools I work with
-
-- **Languages:** TypeScript, JavaScript, PHP, SQL
-- **Frontend:** React, Next.js, HTML, CSS
-- **Backend:** Laravel, Node.js, REST APIs
-- **Data:** MySQL, MariaDB, Redis
-- **Infrastructure:** Linux, Nginx, PHP-FPM, Git
-
-## Engineering interests
-
-Backend systems · Framework design · SSR · Developer tooling · Linux infrastructure · Performance
+- **Languages:** TypeScript, JavaScript, PHP, SQL, HTML5, CSS3
+- **Frameworks:** Next.js, Laravel, React, Tailwind CSS, Bootstrap
+- **Ecommerce & CMS:** Shopify, WordPress, WooCommerce
+- **Automation & APIs:** n8n, REST APIs, Telegram Bot API, WhatsApp Business API, payment gateways
+- **Cloud & DevOps:** AWS EC2, Linux, Nginx, PHP-FPM, Certbot SSL, Git, GitHub Actions
+- **SEO & Analytics:** Google Search Console, Google Analytics, Rank Math
 
 ---
 
-[GitHub](https://github.com/sdev4522)
+📩 **Hire me:** sdev66878@gmail.com · 🌐 [resend.in](https://resend.in) · 📍 India, working worldwide (remote)
